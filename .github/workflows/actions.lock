@@ -7,7 +7,6 @@ workflows:
         - 'actions/checkout@v4.4.0'
         - 'actions/setup-java@v4.9.1'
         - 'browser-actions/setup-chrome@latest'
-        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'maxim-lobanov/setup-xcode@v1.7.0'
         - 'nick-fields/retry@v2.9.0'
     '.github/workflows/gradle-wrapper.yaml':
@@ -16,6 +15,9 @@ workflows:
     '.github/workflows/release.yml':
         - 'actions/checkout@v4.4.0'
         - 'actions/setup-java@v4.9.1'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v4.4.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v4.4.0':
         ref: 'v4.4.0'
