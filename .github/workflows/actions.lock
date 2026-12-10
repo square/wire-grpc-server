@@ -6,8 +6,7 @@ workflows:
     '.github/workflows/build.yml':
         - 'actions/checkout@v4.4.0'
         - 'actions/setup-java@v4.9.1'
-        - 'browser-actions/setup-chrome@latest'
-        - 'github/gh-actions-lock@verify/v0.5.1'
+        - 'browser-actions/setup-chrome@v2.2.0'
         - 'maxim-lobanov/setup-xcode@v1.7.0'
         - 'nick-fields/retry@v2.9.0'
     '.github/workflows/gradle-wrapper.yaml':
@@ -16,6 +15,9 @@ workflows:
     '.github/workflows/release.yml':
         - 'actions/checkout@v4.4.0'
         - 'actions/setup-java@v4.9.1'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v4.4.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v4.4.0':
         ref: 'v4.4.0'
@@ -27,8 +29,8 @@ dependencies:
         commit: 'sha1-cf277c60eb25467037889841efdb72551f06f6c3'
         owner_id: 44036562
         repo_id: 196057608
-    'browser-actions/setup-chrome@latest':
-        ref: 'latest'
+    'browser-actions/setup-chrome@v2.2.0':
+        ref: 'v2.2.0'
         commit: 'sha1-48ad923757ca74d66703209fe939badbdf80f2f4'
         owner_id: 77263318
         repo_id: 327321858
